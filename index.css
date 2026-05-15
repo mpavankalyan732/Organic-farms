@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-nature-50: #f7f8f6;
+  --color-nature-100: #ecefec;
+  --color-nature-200: #d0d9cd;
+  --color-nature-300: #aab9a4;
+  --color-nature-400: #7d9275;
+  --color-nature-500: #5c7354;
+  --color-nature-600: #485b41;
+  --color-nature-700: #3a4a35;
+  --color-nature-800: #303b2c;
+  --color-nature-900: #293226;
+  --color-nature-950: #151b14;
+
+  --color-earth-50: #faf7f5;
+  --color-earth-100: #f4ede9;
+  --color-earth-200: #eadad1;
+  --color-earth-300: #dbbfb0;
+  --color-earth-400: #c59d88;
+  --color-earth-500: #b48169;
+  --color-earth-600: #a66d56;
+  --color-earth-700: #8b5947;
+  --color-earth-800: #714a3e;
+  --color-earth-900: #5d3f36;
+  --color-earth-950: #31201b;
+
+  --font-sans: "Inter", "system-ui", "sans-serif";
+  --font-display: "Outfit", "system-ui", "sans-serif";
+}
+
+@layer base {
+  body {
+    @apply bg-nature-50 text-nature-950 font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-nature-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-nature-700 text-white rounded-full font-medium transition-all hover:bg-nature-800 active:scale-95 shadow-sm;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-3 bg-white text-nature-700 border border-nature-200 rounded-full font-medium transition-all hover:bg-nature-50 active:scale-95 shadow-sm;
+  }
+
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+
+  .nav-link {
+    @apply text-nature-700 hover:text-nature-950 font-medium transition-colors;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-nature-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-nature-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-nature-400;
+}
